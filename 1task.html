@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Блокові та Інлайнові елементи</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        .block-el {
+            background-color: #e89a9a;
+            border: 2px solid rgb(255, 0, 0);
+            margin-bottom: 10px;
+            padding: 10px;
+        }
+        .inline-el {
+            background-color: #80ed80;
+            border: 2px solid rgb(0, 130, 0);
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Блокові vs Інлайнові</h1>
+
+    <div class="block-el">div1 займає всю доступну ширину і починається з нового рядка</div>
+    <div class="block-el">div2 падає під ноги повелителю div1</div>
+
+    <hr>
+
+    <p>
+        Бла бла бла блю блю блю блі блі блі 
+        <span class="inline-el">SPAN інлайноввий полупокер</span>. 
+        сидить і не рипається а його кореш<span class="inline-el">такий самий по розуму</span> поруч з ним
+    </p>
+</body>
+</html>
